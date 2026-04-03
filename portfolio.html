@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="portfolio.css">
+    <title>Document</title>
+</head>
+<body>
+        <nav id="nav">
+            <span id="dp">DP</span>
+            <ul>
+                <a href="" id="a1"><li>Home</li></a>
+                <a href="" id="a2"><li>About</li></a>
+                <a href="#myskills" id="a3"><li>My Skills</li></a>
+                <a href="#journey" id="a4"><li>Resume</li></a>
+                <a href="#Services" id="a5"><li>Services</li></a>
+
+                <button class="display-mode" type="button" onclick="lightmode()" id="light">light mode</button>
+                <button type="button" class="display-mode" onclick="darkmode()" id="dark">Dark mode</button>
+                 
+                
+            </ul>
+            <li><select name="" id="display-mode">
+                    <option value="" >Display mode</option>
+                    <option value="lightmode">light mode</option>
+                    <option value="darkmode">Dark mode</option>
+                </select></li>
+            
+            <button>CONTACT US</button>
+        </nav>
+        <header id="header">
+        <section id="intro">
+            <div>
+                <h1 id="h1-intro">Hi, I'm David Precious</h1>
+                <h2>A Frontend Developer and <br>Machine Learning Engineer</h2>
+                <p id="p-intro">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempora, voluptates? Velit quaerat dolores ad optio dignissimos possimus in, est nisi eaque ipsum illo culpa aliquam unde autem facere nesciunt neque quae, nobis reiciendis quis doloremque qui aut amet explicabo. 
+                    </p>
+                <div>
+                    <div><i class="fa-brands fa-facebook-f"></i></div>
+                    <div><i class="fa-brands fa-twitter"></i></i></div>
+                    <div><i class="fa-brands fa-instagram"></i></div>
+                </div>
+            </div>
+            <div id="img"><img src="./images/profile.jpeg" alt=""></div>
+        </section>
+
+        <button class="btn" id="btn1">Hire Me</button>
+        <button class="btn" id="btn">Lets talk</button>
+    </header>
+
+    <section class="Services" id="Services">
+        <h1 id="h1-services">Services</h1>
+        <div class="my-services">
+            <div id="d1-services">
+                <div id="i1"><i class="fa-solid fa-code" id="1i"></i></div>
+                <h3 id="h3-services1">Web Development</h3>
+                <p id="p1-services">We create responsive, modern websites that look great on all devices and help you grow your business online</p>
+                <button id="btn4">Learn More</button>
+            </div>
+            <div id="d2-services">
+                <div id="i2"><i class="fa-solid fa-circle-user" id="2i"></i></div>
+                <h3 id="h3-services2">Contract Writer</h3>
+                <p id="p2-services">We create high quality content for businesses and individuals, including articles, blog pots, and marketing materials</p>
+                <button id="btn2">Learn More</button>
+            </div>
+            <div id="d3-services">
+                <div id="i3"><i class="fa-solid fa-pen-nib" id="3i"></i></div>
+                <h3 id="h3-services3">UI/UX Design</h3>
+                <p id="p3-services">Design beautiful, user-friendly interfaces that enhance user experience and drive engagement</p>
+                <button id="btn3">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="journey">
+        <h1 id="h1-journey">My Journey</h1>
+        <div class="journey" id="journey1">
+            <div class="education">
+                <h3 id="h3-journey">Education</h3>
+                <div>
+                    <h2 id="h2-j1">2019 - 2020</h2>
+                    <h3 id="h3-j1">National Youth Services Corps (NYSC)</h3>
+                    <p id="p-j1">Taught mathematics and computer science to the students in senior secondary school, izom. Niger State</p>
+                </div>
+                <div>
+                    <h2 id="h2-j2">2013 - 2018</h2>
+                    <h3 id="h3-j2">Michael Okpara University of Agriculture, Umudike</h3>
+                    <p id="p-j2">Bachelor of Engineering(Computer Engineering)</p>
+                </div>
+                <div>
+                    <h2 id="h2-j3">2006 - 2012</h2>
+                    <h3 id="h3-j3">Standard group of Schools</h3>
+                    <p id="p-j3">Was a science student in this prestigous school. Senior Secondary Certificate Examination</p>
+                </div>
+            </div>
+            <div class="experience">
+                <h3 id="h3-exp">Experience</h3>
+                <div>
+                    <h2 id="h2-j4">November 2019 - Present</h2>
+                    <h3 id="h3-j4">Senior Front End Developer</h3>
+                    <p id="p-j4">Facebook, Inc. San Francisco</p>
+                </div>
+                <div>
+                    <h2 id="h2-j5">March 2015 - November 2019</h2>
+                    <h3 id="h2-j5">Front-end Engineer</h3>
+                    <p id="p-j5">Google, Inc. San Francisco</p>
+                </div>
+                <div>
+                    <h2 id="h2-j6">January 2010 - March 2015</h2>
+                    <h3 id="h3-j6">Web Designer</h3>
+                    <p id="p-j6">Github, inc. San Francisco</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="myskills">
+        <h1 id="h1-skill">My Skills</h1>
+        <div class="skills-container" id="skill-cont">
+            <div class="coding">
+                <h2 id="h2-code">Coding Skills</h2>
+                <div id="coding-cont">
+                    <div class="span">
+                        <span id="ht1">HTML</span>
+                        <span id="percent1">90%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container"></div></div>
+                    <div class="span">
+                        <span id="ht2">CSS</span>
+                        <span id="percent2">95%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container" style="width: 33rem;"></div></div>
+                    <div class="span">
+                        <span id="ht3">Javascript</span>
+                        <span id="percent3">89%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container" style="width: 29rem;"></div></div>
+                    <div class="span">
+                        <span id="ht4">Python</span>
+                        <span id="percent4">93%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container" style="width: 31.5rem;"></div></div>
+                </div>
+            </div>
+            <div class="professional" id="prof">
+                <h2 id="h2-profe">Professional Skills</h2>
+                <div id="prof-cont">
+                    <div class="span">
+                        <span id="ht5">Web Design</span>
+                        <span id="percent5">92%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container" style="width: 31rem;"></div></div>
+                    <div class="span">
+                        <span id="ht6">Web Development</span>
+                        <span id="percent6">87%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container" style="width: 29rem;"></div></div>
+                    <div class="span">
+                        <span id="ht7">Graphic Design</span>
+                        <span id="percent7">69%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container" style="width: 23rem;"></div></div>
+                    <div class="span">
+                        <span id="ht8">Machine Learning Engineering</span>
+                        <span id="percent8">81%</span>
+                    </div>
+                    <div class="rating-container"><div class="inner-container" style="width: 27rem;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Me!</h1>
+        <div>
+            <form action="">
+                    <h2>Let's build something - say Hi ✌️</h2>
+                    <div class="input">
+                        <input type="text" placeholder="Full name" required>
+                        <input type="email" placeholder="Email address" required>
+                        <input type="number" placeholder="Phone number" required>
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <textarea name="" id="" placeholder="Write your idea"></textarea>
+                    <br><br><button type="submit" id="form-btn">Submit</button>
+            </form>
+            <div>
+                <div>
+                    <div>
+                        <h2>David Precious</h2>
+                        <p>Designer - Developer - Professional writer</p>
+                    </div>
+                    <div id="phone"><i class="fa-solid fa-phone"></i></div>
+                </div>
+                <div>
+                    <i class="fa-regular fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>davidprecious17@gmail.com</p>
+                    </div>
+                </div>
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Rivers State, Nigeria</p>
+                    </div>
+                </div>
+                <div>
+                    <i class="fa-regular fa-clock"></i>
+                    <div>
+                        <h3>Working hours</h3>
+                        <p>Mon - Fri.  9:00 - 17:00</p>
+                    </div>
+                </div>
+                <div>
+                        <div><i class="fa-brands fa-facebook-f"></i></div>
+                        <div><i class="fa-brands fa-twitter"></i></i></div>
+                        <div><i class="fa-brands fa-instagram"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+<script src="portfolio.js"></script>
+</html>
